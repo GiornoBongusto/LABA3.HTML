@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Table</title>
+
+<style>
+
+body {
+    margin: 0;
+    padding: 40px;
+    background: #e6e6e6;
+    font-family: Arial;
+}
+
+div {
+    overflow: auto;
+    max-height: 400px;
+    border: 1px solid #ccc;
+}
+
+table {
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+th, td {
+    padding: 15px 25px;
+    text-align: center;
+}
+
+thead th {
+    background: #8fb7c3;
+    position: sticky;
+    z-index: 2;
+    top: 0;
+}
+
+thead th:first-child{
+    left: 0;
+    z-index: 3;
+}
+
+tr th:first-child, tr td:first-child {
+    position: sticky;
+    left: 0;
+    background: #8fb7c3;
+}
+
+tbody tr:nth-child(odd) {
+    background: #dcdcdc;
+}
+
+tbody tr:nth-child(even) {
+    background: #cfcfcf;
+}
+
+</style>
+</head>
+
+<body>
+
+<div>
+<table>
+    <thead>
+        <tr>
+            <th></th>
+            <th>Header 1</th>
+            <th>Header 2</th>
+            <th>Header 3</th>
+            <th>Header 4</th>
+            <th>Header 5</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Line 1</td>
+            <td>23</td><td>123</td><td>43</td><td>12</td><td>76</td>
+        </tr>
+        <tr>
+            <td>Line 2</td>
+            <td>23</td><td>123</td><td>43</td><td>12</td><td>76</td>
+        </tr>
+        <tr>
+            <td>Line 3</td>
+            <td>34</td><td>63</td><td>25</td><td>7</td><td>23</td>
+        </tr>
+        <tr>
+            <td>Line 4</td>
+            <td>23</td><td>23</td><td>23</td><td>23</td><td>23</td>
+        </tr>
+        <tr>
+            <td>Line 5</td>
+            <td>23</td><td>23</td><td>23</td><td>23</td><td>23</td>
+        </tr>
+        <tr>
+            <td>Line 6</td>
+            <td>23</td><td>23</td><td>23</td><td>23</td><td>23</td>
+        </tr>
+        <tr>
+            <td>Line 7</td>
+            <td>23</td><td>23</td><td>23</td><td>23</td><td>23</td>
+        </tr>
+        <tr>
+            <td>Line 8</td>
+            <td>23</td><td>23</td><td>23</td><td>23</td><td>23</td>
+        </tr>
+        <tr>
+            <td>Line 9</td>
+            <td>23</td><td>23</td><td>23</td><td>23</td><td>23</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>iPhone 13</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    header {
+      font-family: Bitcount Single, sans-serif;
+      background: #333;
+      color: white;
+      padding: 15px 20px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 500;
+      margin-bottom: 10px;    
+    }
+
+    nav {
+      margin-bottom: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .product {
+      width: 700px;
+      margin: 30px auto;
+      background: #fff;
+      border: 1px solid black;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 25px;
+      font-size: 32px;
+    }
+
+    .main-image {
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-top: 1px solid #000;
+      border-bottom: 1px solid #000;
+    }
+
+    .main-image img {
+      max-height: 350px;
+    }
+
+    .dopols {
+      display: flex;
+      width: 100%;
+    }
+
+    .dopol {
+      flex: auto;
+      border-right: 1px solid #000;
+      padding: 10px;
+      box-sizing: border-box;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .dopol img {
+      width: 70px;
+      height: 50px;
+      object-fit: contain;
+    }
+
+    .dopol:hover {
+      background: #ccc;
+    }
+
+    .dopol.active {
+      background: #858585;
+    }
+
+    .info {
+      padding: 20px;
+    }
+
+    .price {
+      font-size: 26px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    ul {
+      margin: 10px 0;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #333;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #555;
+    }
+
+    footer {
+    font-family: Bitcount Single, sans-serif;
+    background: #333;
+    color: white;
+    padding: 15px;
+    display: flex;
+    }
+
+    footer a {
+    color: #bdef67;
+    margin: 10px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">ELECTRONICSS</div>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="#">Каталог</a>
+      <a href="#">О нас</a>
+      <a href="#">Контакты</a>
+      <a href="#">Корзина</a>
+      <a href="info.html">Оплата и доставка</a>
+    </nav>
+</header>
+
+<div class="product">
+
+  <h1>iPhone 13</h1>
+
+  <div class="main-image">
+    <img src="https://twigo.ru/center/iblock/24c/vss1qvi6r0r2g4octvwodu8n3a32lxj7/9.png">
+  </div>
+
+    <div class="dopols">
+      <a class="dopol active" href="./product.html"><img src="https://twigo.ru/center/iblock/24c/vss1qvi6r0r2g4octvwodu8n3a32lxj7/9.png" alt="A" /></a>
+      <a class="dopol" href="./product2.html"><img src="./1.jpg" alt="B" /></a>
+      <a class="dopol" href="./product3.html"><img src="./2.jpg" alt="C" /></a>
+    </div>
+  </div>
+
+  <div class="info">
+
+    <div class="price">55 000 ₽</div>
+
+    <h3>Характеристики:</h3>
+    <ul>
+      <li>Экран: 6.1"</li>
+      <li>Память: 128 ГБ</li>
+      <li>Камера: 12 МП</li>
+      <li>Процессор: A15 Bionic</li>
+      <li>Цвет: Черный</li>
+    </ul>
+
+    <h3>Описание:</h3>
+    <p>
+      iPhone 13 — современный смартфон с высокой производительностью,
+      отличной камерой и стильным дизайном. Подходит для игр, фото и повседневных задач.
+    </p>
+
+    <button>Добавить в корзину</button>
+
+  </div>
+
+</div>
+<footer>
+  <p>© 2024 ELECTRONICSS. Все права защищены.</p>
+  <p> 
+    <a href="#">📞 +8(800) 555 35 35</a> |
+    <a href="#">✉️ info@electronics.ru</a> |
+    <a href="#">VK</a> |
+    <a href="#">Telegram</a> |
+    <a href="#">Instagram</a>
+    </p>
+</footer>
+</body>
+</html>

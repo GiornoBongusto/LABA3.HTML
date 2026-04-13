@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ELECTRONICS STORE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            
+        }
+        header {
+            font-family: Bitcount Single, sans-serif;
+            background: #333;
+            color: white;
+            padding: 17px 20px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 500;
+            margin-bottom: 10px;    
+        }
+         form input {
+            padding: 8px;
+            width: 220px;
+            border-radius: 2px;
+        }
+        form button {
+            padding: 8px 12px;
+            border: none;
+            background: #aeaeae;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+        nav {
+            margin-bottom: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 23px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        .sale{
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+        article {
+            background: white;
+            width: 280px;
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #000;
+            text-align: center;
+        }
+        article img {
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+        article b {
+            display: block;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        article i {
+            display: block;
+            color: grey;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .product-link {
+        text-decoration: none;
+        color: inherit;
+        }
+
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        article button {
+            background: #333;
+            color: white;
+            border: none;
+            padding: 5px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+        } 
+        footer {
+            font-family: Bitcount Single, sans-serif;
+            background: #333;
+            color: white;
+            padding: 15px;
+            display: flex;
+        }
+        footer a {
+            color: #bdef67;
+            margin: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">ELECTRONICSS</div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="#">Каталог</a>
+            <a href="#">О нас</a>
+            <a href="#">Контакты</a>
+            <a href="#">Корзина</a>
+            <a href="info.html">Оплата и доставка</a>
+        </nav>
+        <form>
+            <input placeholder="Поиск товара...">
+            <button>Поиск</button>
+        </form>
+    </header>
+    <main>
+        <h1>Добро пожаловать в магазин ELECTRONICSS!</h1>
+        <section class="popular">
+            <h2>Популярные товары</h2>
+            <div class="products">
+            <a href="product.html" class="product-link">
+            <article>
+                <img src="https://twigo.ru/center/iblock/24c/vss1qvi6r0r2g4octvwodu8n3a32lxj7/9.png" alt="Смартфон">
+                <b>iPhone 13</b>
+                <i>6.1", 128 ГБ</i>
+                <div class="price">55.000₽</div>
+                <button>Добавить в корзину</button>
+            </article>
+            </a>
+
+            <article>
+                <img src="https://twigo.ru/center/iblock/87c/8h0upov8e5b1fvd01kuuytcb6ed4mm5m/photo_5438142171648739585_w.jpg" alt="Ноутбук">
+                <b>MacBook Pro 16"</b>
+                <i>Intel i7, 16 ГБ RAM, 512 ГБ SSD</i>
+                <div class="price">140.000 ₽</div>
+                <button>Добавить в корзину</button>
+            </article>
+
+            <article>
+                <img src="https://ir.ozone.ru/s3/multimedia-1-2/wc1000/7167608714.jpg" alt="Смартфон">
+                <b>Vivo x200 Pro"</b>
+                <i>6.78", 512 ГБ</i>
+                <div class="price">94.000 ₽</div>
+                <button>Добавить в корзину</button>
+            </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Скидки!</h2>
+            <div class="sale">
+                <article>
+                    <img src="https://c.dns-shop.ru/thumb/st1/fit/500/500/0957434f94bb40c5e14053290f772e2f/926340925725ce5742b718b5056f2d7b647bb4b7e788c3aff7fb0fe9ae6e2679.jpg.webp" alt="Смартфон">
+                    <b>Samsung Galaxy S25 Ultra</b>
+                    <i>6.9" 256 ГБ</i>
+                    <s>95.000</s>
+                    <div class="price">84.000₽</div>
+                    <button>Добавить в корзину</button>
+                </article>
+                <article>
+                    <img src="https://c.dns-shop.ru/thumb/st1/fit/500/500/0df13793d1893d2c751afbdb15933fae/42fe3327b83686d0ca5da867c72f500b28119a9fada48456188ed7716ed2e811.jpg.webp" alt="Смартфон">
+                    <b>ARDOR GAMING INFINITY PRO AQ27H1</b>
+                    <i>27", 2560x1440 200 Гц</i>
+                    <s>20.000</s>
+                    <div class="price">17.000₽</div>
+                    <button>Добавить в корзину</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <p>© 2024 ELECTRONICSS. Все права защищены.</p>
+    <p> 
+        <a href="">📞 +8(800) 555 35 35</a> |
+        <a href="#">✉️ info@electronics.ru</a> |
+        <a href="#">VK</a> |
+        <a href="#">Telegram</a> |
+        <a href="#">Instagram</a>
+    </p>
+    </footer>
+</body>
+</html>
